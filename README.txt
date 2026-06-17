@@ -1,6 +1,6 @@
 AI Travel Planner for Students
 
-Developed By: Your Name
+Developed By: Vidhi Nareshkumar Desai
 
 Description:
 This project uses Google Gemini AI to generate personalized travel itineraries for students based on destination, budget, travel style, travel mode, group type, food preference, hotel preference, and must-visit places.
